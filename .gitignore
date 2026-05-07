@@ -1,0 +1,45 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Файлы IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Логи и БД
+*.log
+*.sqlite
+*.db
+
+# Файлы с секретами и переменными окружения
+.env
+secrets.py
+config_local.py
+
+# Отчеты тестов (если генерируете локально)
+htmlcov/
+.tox/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Файлы, которые создает Allure
+allure-results/
+allure-report/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db

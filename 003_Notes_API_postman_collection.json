@@ -1,0 +1,176 @@
+{
+  "info": {
+    "_postman_id": "3edbb715-357b-46d2-b9fe-33a7650d2f25",
+    "name": "Notes API Documentation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39363661"
+  },
+  "item": [
+    {
+      "name": "201 User register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"{{$randomFirstName}}\",\r\n    \"email\": \"{{$randomEmail}}\",\r\n    \"password\": \"user_123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{user_register}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{user_register}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "200 User login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"dolores_walsh@hotmail.com\",\r\n    \"password\": \"user_123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{user_login}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{user_login}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "200 Update user profile",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "d384cf4944354db1b2e7543101ffb2ddfdfacfe1cdc04fb9a21bb55b2014055f",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"{{$randomFirstName}}\",\r\n    \"phone\": \"89261112234\",\r\n    \"company\": \"{{$randomCompanyName}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{user_update_profile}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{user_update_profile}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 User register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"\",\r\n    \"email\": \"{{$randomEmail}}\",\r\n    \"password\": \"user_123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{user_register}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{user_register}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 User login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"test_email@ya.ru\",\r\n    \"password\": \"user_123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{user_login}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{user_login}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "Base_URL_expandtesting",
+      "value": ""
+    },
+    {
+      "key": "user_register",
+      "value": ""
+    },
+    {
+      "key": "user_login",
+      "value": ""
+    },
+    {
+      "key": "user_update_profile",
+      "value": ""
+    }
+  ]
+}
