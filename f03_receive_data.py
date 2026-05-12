@@ -57,3 +57,10 @@ def retrieve_profile_info(token):
         f"{f02_config.base_URL}{f02_config.endpoint_retrieve_profile_info}",
         headers=header_token,
     )
+
+
+def retrieve_profile_info_without_token():
+    # Функция БЕЗ токена (нужна для негативных проверок)
+    return requests.get(
+        f"{f02_config.base_URL}{f02_config.endpoint_retrieve_profile_info}"
+    )

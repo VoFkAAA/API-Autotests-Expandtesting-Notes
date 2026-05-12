@@ -33,6 +33,7 @@ def test_positive_200_login_user_1_all_fields_correct():
     ## Можно проверить и остальные поля на соответствие типов данных
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Удалить пользователя: не будет ошибки 409 Conflict; не увеличивается БД
@@ -68,6 +69,7 @@ def test_negative_400_wrong_type_in_email():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Удалить пользователя: не будет ошибки 409 Conflict; не увеличивается БД
@@ -103,6 +105,7 @@ def test_negative_401_unauthorized():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Удалить пользователя: не будет ошибки 409 Conflict; не увеличивается БД

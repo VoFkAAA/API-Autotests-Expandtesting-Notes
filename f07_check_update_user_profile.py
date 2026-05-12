@@ -16,6 +16,7 @@ def test_positive_200_update_user_profile_only_required():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Передать токен с запросом
@@ -59,6 +60,7 @@ def test_positive_200_update_user_profile_all_fields():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Передать токен с запросом
@@ -105,6 +107,7 @@ def test_negative_400_update_user_profile_only_required_wrong_type_in_name():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Передать токен с запросом
@@ -140,6 +143,7 @@ def test_negative_400_update_user_profile_all_fields_wrong_type_in_name():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Передать токен с запросом
@@ -189,6 +193,7 @@ def test_negative_401_unauthorized():
     assert login_response.status_code == 200
 
     # Получить/забрать токен из ответа
+    # TODO: внести token в отдельный файл (для безопасности)
     token = login_response.json()["data"]["token"]
 
     # Передать токен с запросом на update profile
