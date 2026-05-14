@@ -64,3 +64,9 @@ def retrieve_profile_info_without_token():
     return requests.get(
         f"{f02_config.base_URL}{f02_config.endpoint_retrieve_profile_info}"
     )
+
+
+def forgot_password(user_data):
+    return requests.post(
+        f"{f02_config.base_URL}{f02_config.endpoint_forgot_password}", json=user_data
+    )

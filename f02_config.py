@@ -14,3 +14,5 @@ endpoint_update_users_profile = "/users/profile"
 endpoint_delete_account = "/users/delete-account"
 
 endpoint_retrieve_profile_info = "/users/profile"
+
+endpoint_forgot_password = "/users/forgot-password"

@@ -12,6 +12,7 @@
     
 *В тестах используются РЕАЛЬНЫЕ ответы (ФР из Postman)*  
 
+============================================================
 #### Registration:  
 
 *ОР (Swagger):*  
@@ -21,6 +22,7 @@
 "message": "User name must be between 4 and 30 characters"  
 
 
+============================================================
 #### Login - 400 Bad Request:  
 
 *ОР (Swagger):*  
@@ -32,6 +34,7 @@
 *В тестах используются РЕАЛЬНЫЕ ответы (ФР из Postman)*  
 
 
+============================================================
 #### Login - 401 Unauthorized:  
 
 *ОР (Swagger):*  
@@ -43,6 +46,7 @@
 *В тестах используются РЕАЛЬНЫЕ ответы (ФР из Postman)*  
 
 
+============================================================
 #### Update 
 
 *ОР (Swagger):*  
@@ -54,6 +58,7 @@
 *В тестах используются РЕАЛЬНЫЕ ответы (ФР из Postman)*  
 
 
+============================================================
 #### Retrieve user profile information - 401 Unauthorized:  
 
 *ОР (Swagger):*  
@@ -61,5 +66,17 @@
 
 *ФР (Postman):*  
 "message": "No authentication token specified in x-auth-token header"  
+
+*В тестах используются РЕАЛЬНЫЕ ответы (ФР из Postman)*  
+
+
+============================================================
+#### Forgot password - 400 Bad Request
+
+*ОР (Swagger):*  
+"message": "Bad Request"  
+
+*ФР (Postman):*  
+"message": "A valid email address is required"  
 
 *В тестах используются РЕАЛЬНЫЕ ответы (ФР из Postman)*  

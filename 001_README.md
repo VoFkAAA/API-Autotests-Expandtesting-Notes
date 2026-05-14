@@ -18,7 +18,7 @@ python.exe -m pip install --upgrade pip
 *Запуск отдельного теста (файла):* 
 
 ```bash 
-python {имя_файла}
+pytest {имя_файла}
 ```
 
 *Запуск (скрипт):*

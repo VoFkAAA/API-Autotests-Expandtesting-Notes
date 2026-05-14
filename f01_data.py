@@ -67,6 +67,9 @@ body_update_user_3_all_fields = {
     "company": fake.company(),
 }
 
+body_forgot_password_required_field = {"email": fake.email()}
+
+
 # ======== НЕКОРРЕКТНЫЕ ДАННЫЕ ========
 
 invalid_data_register_empty_name = {
@@ -102,3 +105,7 @@ invalid_data_body_update_user_1_all_fields_wrong_type_in_name = {
     ## даже если будут нули, единица в конце гарантирует "существующий" номер
     "company": fake.company(),
 }
+
+body_forgot_password_not_full_email = {"email": "partofemail"}
+
+body_forgot_password_wrong_type_in_email = {"email": 123456789}
