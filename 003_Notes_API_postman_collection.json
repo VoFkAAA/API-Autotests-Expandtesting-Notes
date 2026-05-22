@@ -36,7 +36,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"email\": \"dolores_walsh@hotmail.com\",\r\n    \"password\": \"user_123\"\r\n}",
+          "raw": "{\r\n    \"email\": \"wellington_durgan17@gmail.com\",\r\n    \"password\": \"user_123\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -79,6 +79,61 @@
           "raw": "{{Base_URL_expandtesting}}{{user_update_profile}}",
           "host": [
             "{{Base_URL_expandtesting}}{{user_update_profile}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "200 Retrieve profile info",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-auth-token",
+            "value": "4195148f91af4d6cb9fec6686be8415c6dda9e24b91941abaff0e51f673b36cc",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{retrieve_profile_info}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{retrieve_profile_info}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "200 Forgot pasword - send reset link to email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"quinn54@hotmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL_expandtesting}}{{user_forgot_password}}",
+          "host": [
+            "{{Base_URL_expandtesting}}{{user_forgot_password}}"
           ]
         }
       },
@@ -170,6 +225,14 @@
     },
     {
       "key": "user_update_profile",
+      "value": ""
+    },
+    {
+      "key": "retrieve_profile_info",
+      "value": ""
+    },
+    {
+      "key": "user_forgot_password",
       "value": ""
     }
   ]
